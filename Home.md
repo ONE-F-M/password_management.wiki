@@ -5,4 +5,8 @@ One FM Password Management is built on the [Frappe Framework](https://github.com
 ## Install
 To Install [One Fm Password Management](https://github.com/ONE-F-M/password_management), use [Frappe Bench](https://github.com/frappe/bench)
 
+## Guides
+* User Guide One Fm Password Management
+
+
 
