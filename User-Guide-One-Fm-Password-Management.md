@@ -20,7 +20,8 @@ Generate Strong Password button will allow you to create a new strong Password, 
 Administrator and Credential Owner can add or delete the user list
 
 ### Actions
-Actions are possible for the users in the user list, credential owner and for Administrator.
 * **Create New Strong Password** button will allow user to create a new strong password and update to the document, If the session user have the the existing password.
 * **Change Ownership** button will allow Credential Owner to change the Credential Ownership.
 * **Get My Password** button will allow user to get the password in the document, If the session user is in the user list or Administrator or Credential Owner. Get My Password button will copy the password to clipboard.
+
+Note: Actions are possible for the users in the user list, credential owner and for Administrator.
